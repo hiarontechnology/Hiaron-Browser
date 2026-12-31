@@ -13,7 +13,7 @@
 ![Language](https://img.shields.io/badge/language-Java%20%7C%20Rust-blue)
 ![Version](https://img.shields.io/badge/version-3.161.5.11-FF5408)
 
-[🌐 Website](https://hiaron.com/hiaron-browser) • [⬇️ Download](https://hiaron.com/hiaron-browser)
+[🌐 Website](https://hiaron.com/) • [⬇️ Download](https://hiaron.com/hiaron-browser)
 
 [Information](#-app-information) • [Features](#-features) • [Privacy](#-privacy-and-security) • [Build](#-building-from-source) • [Limitations](#-known-limitations) • [Licenses](#-licenses)
 
@@ -40,8 +40,8 @@ Hiaron Browser is an Android browser built on **GeckoView**, the engine behind F
 |---|---|
 | **App name** | Hiaron Browser |
 | **Developer** | Hiaron Technology |
-| **Version** | 3.161.5.11 |
-| **Updated** | 23 December 2026 |
+| **Version** | 3.161.6.21 |
+| **Updated** | 31 December 2026 |
 | **Size** | 95 MB |
 | **Requires** | Android 9.0 or newer |
 | **Platform** | Android |
